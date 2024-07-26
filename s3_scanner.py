@@ -45,3 +45,4 @@ if __name__ == '__main__':
     prefix = argv[2] if len(argv) > 2 else ''
     changed = scan_bucket(bucket, prefix)
     print('Scan complete. New files found.' if changed else 'No new files found.')
+
