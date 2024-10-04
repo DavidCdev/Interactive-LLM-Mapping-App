@@ -32,3 +32,4 @@ def db_session(path='claims.db'):
     finally:
         conn.commit()
         conn.close()
+
